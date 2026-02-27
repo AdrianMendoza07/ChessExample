@@ -4,6 +4,8 @@
  */
 package core.chess.pieces;
 
+import core.chess.board.Position;
+
 /**
  *
  * @author cmadrian
@@ -12,6 +14,11 @@ public class Rook extends Piece {
 
     public boolean castling(Rook rook) {
         return false;
+    }
+
+    @Override
+    public boolean move(Position position) {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 
 }

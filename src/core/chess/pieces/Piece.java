@@ -11,13 +11,12 @@ import core.chess.board.Position;
  *
  * @author cmadrian
  */
-public class Piece {
+public abstract class Piece {
 
     protected boolean color;
     protected Chess chess;
     protected Position position;
 
-    public boolean move(Position position) {
-        return false;
-    }
+    public abstract boolean move(Position position);
+
 }

@@ -4,6 +4,8 @@
  */
 package core.chess.pieces;
 
+import core.chess.board.Position;
+
 /**
  *
  * @author cmadrian
@@ -18,4 +20,10 @@ public class Pawn extends Piece {
         return false;
     }
 
+    @Override
+    public boolean move(Position position) {
+        throw new UnsupportedOperationException("Not supported yet."); 
+    }
+
+    
 }
