@@ -14,6 +14,11 @@ public class King extends Piece {
 
     private boolean check;
 
+    public King(boolean color){
+        super(color);
+        
+    }
+
     public boolean castling(Rook rook) {
         return false;
     }

@@ -19,8 +19,19 @@ public class Chess {
     private ArrayList<Piece> pieces;
     private Board board;
 
-    public Chess(Player player1) {
+    public Chess(Player player1, Player player2, ArrayList<Piece> pieces, Board board) {
         this.player1 = player1;
+        this.player2 = player2;
+        this.pieces = pieces;
+        this.board = board;
+
+        this.player1.setChess(this);
+        this.player2.setChess(this);
+        this.board.setChess(this);
+        for (Piece piece : this.pieces) {
+            piece.setChess(this);
+        }
+        
     }
     
     

@@ -16,4 +16,10 @@ public class Position {
     private String column;
     private boolean color;
     private Piece piece;
+
+    public Position(int row, String column, boolean color){
+        this.row = row;
+        this.column = column;
+        this.color = color;
+    }
 }

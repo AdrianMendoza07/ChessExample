@@ -12,8 +12,9 @@ import core.chess.board.Position;
  */
 public class Bishop extends Piece {
 
-    public boolean castling(Rook rook) {
-        return false;
+    public Bishop(boolean color){
+        super(color);
+        
     }
 
     @Override

@@ -12,13 +12,16 @@ import core.chess.board.Position;
  */
 public class Pawn extends Piece {
 
+    public Pawn(boolean color){
+        super(color);
+        
+    }
+
     public boolean promote(int type) {
         return true;
     }
 
-    public boolean castling(Rook rook) {
-        return false;
-    }
+
 
     @Override
     public boolean move(Position position) {

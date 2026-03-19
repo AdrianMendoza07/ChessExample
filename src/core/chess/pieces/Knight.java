@@ -12,9 +12,11 @@ import core.chess.board.Position;
  */
 public class Knight extends Piece {
 
-    public boolean castling(Rook rook) {
-        return false;
+    public Knight(boolean color){
+        super(color);
+        
     }
+
 
     @Override
     public boolean move(Position position) {

@@ -12,6 +12,11 @@ import core.chess.board.Position;
  */
 public class Rook extends Piece {
 
+    public Rook(boolean color){
+        super(color);
+        
+    }
+
     public boolean castling(Rook rook) {
         return false;
     }
